@@ -1,0 +1,25 @@
+# LLM-Based Energy Data Analysis Requirements
+# Core data analysis libraries
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization libraries
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# LLM integration
+groq>=0.4.0
+python-dotenv>=1.0.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# HTTP requests for dataset download
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Development utilities
+pathlib2>=2.3.0
