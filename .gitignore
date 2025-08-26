@@ -35,9 +35,12 @@ env/
 
 # Data files (large)
 data/
-*.txt
 *.csv
 *.zip
+
+# Exclude data text files but keep requirements.txt
+data/*.txt
+household_power_consumption.txt
 
 # IDE
 .vscode/
